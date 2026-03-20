@@ -1,0 +1,200 @@
+:root {
+    --bg: #0f0f1a;
+    --card: #1a1a2e;
+    --text: #ffffff;
+    --primary: #8a2be2;
+}
+
+.light {
+    --bg: #f4f4f4;
+    --card: #ffffff;
+    --text: #111;
+    --primary: #6a0dad;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.5s;
+}
+
+/* MENU */
+header {
+    background: var(--card);
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    text-align: center;
+}
+
+nav a {
+    color: var(--text);
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* BOTÃO TEMA */
+#toggleTema {
+    position: fixed;
+    right: 20px;
+    top: 60px;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    background: var(--primary);
+    color: white;
+    border-radius: 5px;
+}
+
+/* SEÇÕES */
+section {
+    margin: 100px auto;
+    padding: 40px;
+    max-width: 800px;
+    background: var(--card);
+    border-radius: 10px;
+}
+
+/* HERO */
+.hero h1 {
+    font-size: 50px;
+    color: var(--primary);
+    text-align: center;
+}
+
+.hero h2 {
+    font-weight: normal;
+    text-align: center;
+}
+
+.hero h3  {
+
+    text-align: center;
+
+}
+
+/*estilo da formação*/
+.formacao {
+
+    text-align: center;
+    font-size: larger;
+    font-weight: normal
+
+}
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    transition: 0.4s;
+    border-left: 5px solid var(--primary);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.15);
+    
+}
+
+
+
+
+/* FORMULÁRIO*/
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* botao de enviar*/
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+#formContato {
+    margin-top: 30px;  
+    margin-bottom: 1.5rem;
+    width: 100%;
+   
+
+}
+
+#contato {
+    text-align: center;
+    box-shadow: 10px;
+    
+}
+
+
+#formContato input,  
+#formContato textarea {
+
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 70px;
+    border-radius: 8px;
+    background-color: rgba(255,255,255,0.15)
+    
+}
+
+/*mensagem de erro*/
+#msg {
+    margin-top: 35px;
+    font-weight: bold;
+  
+}
+/*inforamcoes de contato minha*/
+.info-contato {
+    
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+    opacity: 1.5
+}
+
+/*dispositivos moveis*/
+
+@media (max-width: 600px) {
+
+
+    #menuBtn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        background: var(--card);
+        position: fixed;
+        top: 60px;
+        width: 100%;
+        left: 0;
+    }
+
+    nav a {
+        padding: 10px;
+        border-top: 1px solid #333;
+    }
+
+    nav.ativo {
+        display: flex;
+    }
+
+}
+
